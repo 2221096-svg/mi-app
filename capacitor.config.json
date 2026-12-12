@@ -1,0 +1,6 @@
+{
+  "appId": "com.demo.yapeia",
+  "appName": "Yape IA Demo",
+  "webDir": "www",
+  "android": { "allowMixedContent": true }
+}

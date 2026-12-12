@@ -1,0 +1,4 @@
+1. Crea un repositorio nuevo en github.com y sube TODO el contenido de esta carpeta (incluida la carpeta oculta .github).
+2. Ve a la pestaña "Actions" -> "Build APK" -> espera ~5 min.
+3. Entra a la ejecucion terminada y descarga "yape-ia-demo-apk" (zip) -> dentro esta app-debug.apk.
+4. Pasalo al celular, abrelo y permite "instalar apps desconocidas".
